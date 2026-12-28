@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nico Vende — Coleccionables, retro y usados</title>
+<meta name="description" content="Catálogo de coleccionables, manuales de auto de época, retro y usados en buen estado. Villa Regina, Río Negro.">
+<meta property="og:title" content="Nico Vende">
+<meta property="og:description" content="Coleccionables, manuales de auto de época, retro y usados en buen estado.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏷️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf9f7; --surface:#ffffff; --ink:#1a1816; --muted:#6b6560;
+  --line:#e6e2dc; --accent:#b4441f; --accent-soft:#fdf1ec;
+  --wa:#25d366; --wa-dark:#1da851;
+  --radius:14px; --shadow:0 1px 2px rgba(26,24,22,.05),0 8px 24px -12px rgba(26,24,22,.14);
+}
+:root:not([data-theme="light"]){
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#141210;--surface:#1e1b19;--ink:#f2efec;--muted:#a39b93;
+    --line:#302b27;--accent:#ff8a5c;--accent-soft:#2a1d17;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);}
+  }
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#141210;--surface:#1e1b19;--ink:#f2efec;--muted:#a39b93;
+  --line:#302b27;--accent:#ff8a5c;--accent-soft:#2a1d17;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);}
+}
+:root[data-theme="dark"]{--bg:#141210;--surface:#1e1b19;--ink:#f2efec;--muted:#a39b93;
+  --line:#302b27;--accent:#ff8a5c;--accent-soft:#2a1d17;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.6);}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.55;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* ---- header ---- */
+header{
+  background:var(--surface);border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:40;
+}
+.hbar{display:flex;align-items:center;gap:16px;padding:14px 0;flex-wrap:wrap}
+.brand{font-weight:700;font-size:1.3rem;letter-spacing:-.02em;margin:0;flex:1 1 auto}
+.brand span{color:var(--accent)}
+.brand small{display:block;font-weight:400;font-size:.78rem;color:var(--muted);letter-spacing:0}
+.hbtn{
+  display:inline-flex;align-items:center;gap:7px;background:var(--wa);color:#fff;
+  text-decoration:none;font-weight:600;font-size:.88rem;padding:9px 15px;border-radius:999px;
+  white-space:nowrap;transition:background .15s;
+}
+.hbtn:hover{background:var(--wa-dark)}
+
+/* ---- hero ---- */
+.hero{padding:40px 0 28px;border-bottom:1px solid var(--line)}
+.hero h2{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.2;margin:0 0 10px;letter-spacing:-.025em;max-width:22ch}
+.hero p{color:var(--muted);margin:0;max-width:56ch;font-size:1rem}
+
+/* ---- controles ---- */
+.controls{
+  display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+  padding:18px 0;position:sticky;top:67px;background:var(--bg);z-index:30;
+  border-bottom:1px solid var(--line);margin-bottom:24px;
+}
+#q{
+  flex:1 1 220px;min-width:180px;padding:10px 14px;border:1px solid var(--line);
+  border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:.92rem;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:.85rem;
+  font-weight:500;transition:all .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* ---- grilla ---- */
+.grid{
+  display:grid;gap:20px;padding-bottom:48px;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(26,24,22,.06),0 16px 32px -14px rgba(26,24,22,.22)}
+.thumb{position:relative;aspect-ratio:1;background:var(--accent-soft);cursor:pointer;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.tag{
+  position:absolute;top:10px;left:10px;background:rgba(26,24,22,.82);color:#fff;
+  font-size:.7rem;font-weight:600;padding:4px 9px;border-radius:999px;
+  letter-spacing:.02em;backdrop-filter:blur(4px);
+}
+.tag.nuevo{background:#1d7a3e}
+.body{padding:15px 16px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.body h3{margin:0;font-size:1rem;line-height:1.3;letter-spacing:-.01em;font-weight:600}
+.precio{font-size:1.35rem;font-weight:700;letter-spacing:-.02em}
+.desc{color:var(--muted);font-size:.87rem;margin:0;flex:1}
+.wa{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--wa);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;
+  padding:11px;border-radius:10px;transition:background .15s;margin-top:2px;
+}
+.wa:hover{background:var(--wa-dark)}
+.wa svg{width:17px;height:17px;fill:currentColor;flex:none}
+
+/* ---- modal ---- */
+dialog{
+  border:none;border-radius:var(--radius);padding:0;max-width:520px;width:calc(100% - 32px);
+  background:var(--surface);color:var(--ink);box-shadow:0 24px 64px -16px rgba(0,0,0,.4);
+}
+dialog::backdrop{background:rgba(26,24,22,.6);backdrop-filter:blur(3px)}
+.m-img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--accent-soft)}
+.m-body{padding:20px}
+.m-body h3{margin:0 0 6px;font-size:1.2rem;letter-spacing:-.015em}
+.m-precio{font-size:1.6rem;font-weight:700;margin-bottom:12px;letter-spacing:-.02em}
+.m-body p{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+.m-body ul{margin:0 0 18px;padding-left:19px;color:var(--muted);font-size:.88rem}
+.m-body li{margin-bottom:4px}
+.m-close{
+  position:absolute;top:12px;right:12px;background:rgba(26,24,22,.7);color:#fff;border:none;
+  width:32px;height:32px;border-radius:999px;cursor:pointer;font-size:1.1rem;line-height:1;
+  backdrop-filter:blur(4px);
+}
+.m-wrap{position:relative}
+
+.vacio{text-align:center;padding:60px 20px;color:var(--muted);grid-column:1/-1}
+
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.87rem;text-align:center}
+footer a{color:var(--accent)}
+
+@media (max-width:560px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+  .body{padding:12px}
+  .body h3{font-size:.9rem}
+  .precio{font-size:1.15rem}
+  .desc{display:none}
+  .controls{top:62px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <h1 class="brand" id="brand">Nico <span>Vende</span><small id="sub"></small></h1>
+    <a class="hbtn" id="waTop" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      Consultar
+    </a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <h2>Lo que tengo para vender, todo junto</h2>
+    <p>Coleccionables, manuales de auto de época, retro y cosas usadas en buen estado. Tocá cualquier artículo para ver el detalle, y consultá directo por WhatsApp.</p>
+  </section>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Buscar…" aria-label="Buscar artículos">
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <main class="grid" id="grid"></main>
+</div>
+
+<dialog id="modal">
+  <div class="m-wrap">
+    <img class="m-img" id="mImg" alt="">
+    <button class="m-close" id="mClose" aria-label="Cerrar">✕</button>
+  </div>
+  <div class="m-body">
+    <h3 id="mNombre"></h3>
+    <div class="m-precio" id="mPrecio"></div>
+    <p id="mDesc"></p>
+    <ul id="mDetalle"></ul>
+    <a class="wa" id="mWa" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      Consultar por WhatsApp
+    </a>
+  </div>
+</dialog>
+
+<footer class="wrap">
+  <p id="pie"></p>
+  <p>Los precios pueden cambiar. Consultá disponibilidad antes de venir.</p>
+</footer>
+
+<script>
+const fmt = n => '$' + n.toLocaleString('es-AR');
+let DATA = null, filtro = 'todos', busq = '';
+
+function waLink(tienda, producto){
+  const base = producto
+    ? `${tienda.mensajeBase} *${producto.nombre}* (${fmt(producto.precio)})`
+    : `${tienda.mensajeBase} los artículos que tenés publicados`;
+  return `https://wa.me/${tienda.whatsapp}?text=${encodeURIComponent(base)}`;
+}
+
+function render(){
+  const {tienda, categorias, productos} = DATA;
+  const grid = document.getElementById('grid');
+  const t = busq.trim().toLowerCase();
+
+  let lista = productos.filter(p => {
+    const okCat = filtro === 'todos' || p.categoria === filtro;
+    const okTxt = !t || (p.nombre + ' ' + p.descripcion + ' ' + (p.detalle||[]).join(' ')).toLowerCase().includes(t);
+    return okCat && okTxt;
+  });
+  lista.sort((a,b) => (b.destacado?1:0) - (a.destacado?1:0) || b.precio - a.precio);
+
+  if(!lista.length){
+    grid.innerHTML = '<p class="vacio">No encontré nada con eso. Probá otra palabra.</p>';
+    return;
+  }
+
+  grid.innerHTML = lista.map(p => `
+    <article class="card">
+      <div class="thumb" data-slug="${p.slug}">
+        <img src="img/${p.slug}.jpg" alt="${p.nombre}" loading="lazy"
+             onerror="this.style.opacity=.25;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1 1%22%3E%3C/svg%3E'">
+        <span class="tag ${p.estado === 'Nuevo' ? 'nuevo' : ''}">${p.estado}</span>
+      </div>
+      <div class="body">
+        <h3>${p.nombre}</h3>
+        <div class="precio">${fmt(p.precio)}</div>
+        <p class="desc">${p.descripcion.length > 95 ? p.descripcion.slice(0,95) + '…' : p.descripcion}</p>
+        <a class="wa" href="${waLink(tienda, p)}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </article>`).join('');
+
+  grid.querySelectorAll('.thumb').forEach(el =>
+    el.addEventListener('click', () => abrir(el.dataset.slug)));
+}
+
+function abrir(slug){
+  const p = DATA.productos.find(x => x.slug === slug);
+  if(!p) return;
+  document.getElementById('mImg').src = `img/${p.slug}.jpg`;
+  document.getElementById('mImg').alt = p.nombre;
+  document.getElementById('mNombre').textContent = p.nombre;
+  document.getElementById('mPrecio').textContent = fmt(p.precio);
+  document.getElementById('mDesc').textContent = p.descripcion;
+  document.getElementById('mDetalle').innerHTML = (p.detalle || []).map(d => `<li>${d}</li>`).join('');
+  document.getElementById('mWa').href = waLink(DATA.tienda, p);
+  document.getElementById('modal').showModal();
+}
+
+async function init(){
+  DATA = await (await fetch('productos.json')).json();
+  const {tienda, categorias} = DATA;
+
+  document.title = `${tienda.nombre} — ${tienda.subtitulo}`;
+  document.getElementById('brand').innerHTML =
+    tienda.nombre.replace(/ (\S+)$/, ' <span>$1</span>') + `<small>${tienda.ciudad}</small>`;
+  document.getElementById('waTop').href = waLink(tienda, null);
+  document.getElementById('pie').textContent = `${tienda.nombre} — ${tienda.ciudad}. Entrega en persona o coordinamos envío.`;
+
+  const chips = document.getElementById('chips');
+  chips.innerHTML = [{id:'todos',nombre:'Todo'}, ...categorias].map(c =>
+    `<button class="chip" data-cat="${c.id}" aria-pressed="${c.id==='todos'}">${c.nombre}</button>`).join('');
+  chips.addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if(!b) return;
+    filtro = b.dataset.cat;
+    chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+    render();
+  });
+
+  document.getElementById('q').addEventListener('input', e => { busq = e.target.value; render(); });
+  document.getElementById('mClose').addEventListener('click', () => document.getElementById('modal').close());
+  document.getElementById('modal').addEventListener('click', e => {
+    if(e.target.id === 'modal') e.target.close();
+  });
+
+  render();
+}
+init();
+</script>
+</body>
+</html>

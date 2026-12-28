@@ -1,0 +1,364 @@
+{
+  "tienda": {
+    "nombre": "Nico Vende",
+    "subtitulo": "Coleccionables, retro y usados en buen estado",
+    "ciudad": "Villa Regina, Río Negro",
+    "whatsapp": "5492984230923",
+    "mensajeBase": "Hola! Te consulto por"
+  },
+  "categorias": [
+    { "id": "manuales", "nombre": "Manuales de auto" },
+    { "id": "coleccion", "nombre": "Coleccionables" },
+    { "id": "retro", "nombre": "Retro y vintage" },
+    { "id": "hogar", "nombre": "Hogar" },
+    { "id": "varios", "nombre": "Varios" }
+  ],
+  "productos": [
+    {
+      "slug": "manual-torino-gs-ts",
+      "nombre": "Manual del dueño Torino GS TS",
+      "categoria": "manuales",
+      "precio": 85000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Manual del dueño original de época del Torino GS y TS, de IKA Renault. No es copia ni reimpresión. El de la guantera, industria argentina.",
+      "detalle": [
+        "Vehículo: Torino GS y TS",
+        "Fabricante: IKA Renault",
+        "Industria argentina",
+        "Original de época, completo"
+      ]
+    },
+    {
+      "slug": "manual-ford-f100",
+      "nombre": "Manual propietario Ford F-100 / F-250 / F-350",
+      "categoria": "manuales",
+      "precio": 58000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Manual del propietario original de época. Cubre las versiones nafta F-100, F-250 y F-350 y las diésel F-100, F-250 y F-3500.",
+      "detalle": [
+        "Industria argentina",
+        "Original de época, completo",
+        "El de la guantera"
+      ]
+    },
+    {
+      "slug": "manual-toyota-corona",
+      "nombre": "Manual del propietario Toyota Corona",
+      "categoria": "manuales",
+      "precio": 54000,
+      "estado": "Usado",
+      "descripcion": "Manual del propietario original de época del Toyota Corona. Tapa roja con la foto del auto.",
+      "detalle": ["Original de época", "Completo y legible"]
+    },
+    {
+      "slug": "manual-fiat-128",
+      "nombre": "Manual uso y manutención Fiat 128",
+      "categoria": "manuales",
+      "precio": 50000,
+      "estado": "Usado",
+      "descripcion": "Manual de uso y manutención original de época del Fiat 128. No es copia ni reimpresión.",
+      "detalle": ["Industria argentina", "Original de época, completo"]
+    },
+    {
+      "slug": "manual-opel-k180",
+      "nombre": "Guía del dueño Opel K-180",
+      "categoria": "manuales",
+      "precio": 45000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Guía del dueño original de General Motors Argentina. El K-180 se fabricó pocos años en el país, así que la documentación original es difícil de conseguir.",
+      "detalle": [
+        "Fabricante: General Motors Argentina",
+        "Original de época",
+        "La tapa tiene el borde superior derecho gastado, se ve en la foto"
+      ]
+    },
+    {
+      "slug": "manual-fiat-125",
+      "nombre": "Manual uso y manutención Fiat 125",
+      "categoria": "manuales",
+      "precio": 42000,
+      "estado": "Usado",
+      "descripcion": "Manual de uso y manutención original de época del Fiat 125.",
+      "detalle": ["Industria argentina", "Original de época, completo"]
+    },
+    {
+      "slug": "catalogo-toyota-cressida",
+      "nombre": "Toyota Cressida Master Catalog 1979",
+      "categoria": "manuales",
+      "precio": 38000,
+      "estado": "Usado",
+      "descripcion": "Catálogo maestro de repuestos original de fábrica Toyota. Catálogo No. 91233-79. Material de taller poco común en el país.",
+      "detalle": [
+        "Series RX30, RX35, MX32 y MX36",
+        "Desde diciembre 1976, edición junio 1979",
+        "En inglés",
+        "Los despieces y números de parte se leen bien"
+      ]
+    },
+    {
+      "slug": "manual-peugeot-504",
+      "nombre": "Manual guantera Peugeot 504 XE",
+      "categoria": "manuales",
+      "precio": 30000,
+      "estado": "Usado",
+      "descripcion": "Manual original de época del Peugeot 504 XE. No es copia ni reimpresión.",
+      "detalle": ["Original de época", "Completo y legible"]
+    },
+    {
+      "slug": "manual-toyota-tarifas",
+      "nombre": "Manual tarifas fijas Toyota 1980",
+      "categoria": "manuales",
+      "precio": 30000,
+      "estado": "Usado",
+      "descripcion": "Manual de tiempos y tarifas de taller que usaban los concesionarios. Publicación original de Toyota Motor Sales Co. Ltd.",
+      "detalle": ["Edición 1980, vehículos comerciales", "Original de época"]
+    },
+    {
+      "slug": "libreta-garantia",
+      "nombre": "Libreta garantía y entrega de época",
+      "categoria": "manuales",
+      "precio": 7000,
+      "estado": "Usado",
+      "descripcion": "Libreta de garantía y entrega de concesionario, original de época. Tapa verde con foto de un auto de los 70.",
+      "detalle": [
+        "ATENCIÓN: bastante deteriorada",
+        "Lomo despegado, canto gastado",
+        "La foto del frente tiene una mancha blanca grande",
+        "Se vende como está, a precio acorde"
+      ]
+    },
+
+    {
+      "slug": "cartas-dragon-ball",
+      "nombre": "Lote 70 cartas Dragon Ball Z Cromy",
+      "categoria": "coleccion",
+      "precio": 28000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Setenta cartas originales de Dragon Ball Z de Cromy. Todas distintas, no hay repetidas. Las clásicas de colección.",
+      "detalle": [
+        "Colores vivos, sin manchas ni humedad",
+        "Sin dobleces ni roturas",
+        "Mezcla de cartas de combate e INSTANTÁNEA",
+        "Goku, Vegeta, Gohan, Krillin, Gotenks, Cooler, Majin Buu y más",
+        "Se venden todas juntas"
+      ]
+    },
+    {
+      "slug": "funko-squanchy",
+      "nombre": "Funko Pop Squanchy — Rick and Morty",
+      "categoria": "coleccion",
+      "precio": 25000,
+      "estado": "Usado",
+      "descripcion": "Funko Pop de Squanchy, el gato de Rick and Morty. Se vende suelto, sin caja.",
+      "detalle": [
+        "SIN CAJA",
+        "Figura de vinilo, aprox 10 cm",
+        "Pintura y detalles en buen estado, sin roturas"
+      ]
+    },
+    {
+      "slug": "funko-meeseeks",
+      "nombre": "Funko Pop Mr. Meeseeks — Rick and Morty",
+      "categoria": "coleccion",
+      "precio": 20000,
+      "estado": "Usado",
+      "descripcion": "Funko Pop de Mr. Meeseeks. Se vende suelto, sin caja.",
+      "detalle": [
+        "SIN CAJA",
+        "LA BASE TRANSPARENTE ESTÁ PEGADA CON PEGAMENTO porque se salía",
+        "No afecta a la figura",
+        "Figura de vinilo, aprox 10 cm"
+      ]
+    },
+    {
+      "slug": "extinguidores",
+      "nombre": "Lote de extinguidores Centinel antiguos",
+      "categoria": "coleccion",
+      "precio": 60000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Lote de extinguidores Centinel antiguos, para colección y decoración.",
+      "detalle": [
+        "SE VENDEN COMO PIEZA DE COLECCIÓN Y DECORACIÓN",
+        "NO FUNCIONAN COMO MATAFUEGO",
+        "NO DEBEN USARSE PARA APAGAR FUEGO"
+      ]
+    },
+
+    {
+      "slug": "stereo-8-apollon",
+      "nombre": "Stereo 8 Apollon para auto, 12v",
+      "categoria": "retro",
+      "precio": 55000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Pasacartuchos Stereo 8 Apollon, Modelo 8 Canales, industria argentina. De los años 70, de los que usaban los cartuchos grandes antes de los casetes.",
+      "detalle": [
+        "SE VENDE SIN PROBAR, no sé si funciona",
+        "N° de serie 2159, industria argentina",
+        "Alimentación 12 volts",
+        "Controles: selector, volumen, balance y tono",
+        "Incluye la cuna de montaje original",
+        "LOS CABLES ESTÁN CORTADOS",
+        "NO incluye cartuchos ni parlantes"
+      ]
+    },
+    {
+      "slug": "faro-antiguo",
+      "nombre": "Faro antiguo de auto",
+      "categoria": "retro",
+      "precio": 15000,
+      "estado": "Usado",
+      "descripcion": "Faro antiguo de auto, pieza de colección o restauración. Tiene un sello estampado que parece decir CIE.",
+      "detalle": ["Original de época", "Para restaurar o decorar"]
+    },
+    {
+      "slug": "soporte-tv-tubo",
+      "nombre": "Soporte de pared para TV de tubo",
+      "categoria": "retro",
+      "precio": 20000,
+      "estado": "Usado",
+      "descripcion": "Soporte de pared metálico para televisor de tubo. De los de antes, de fierro. Aguanta el peso de un tubo sin moverse.",
+      "detalle": [
+        "Estructura metálica reforzada",
+        "Apoyos regulables, corren sobre el riel",
+        "Correas de sujeción",
+        "INCLUYE TARUGOS Y TORNILLOS DE PARED",
+        "También sirve para microondas u horno eléctrico"
+      ]
+    },
+
+    {
+      "slug": "sandwichera-daewoo",
+      "nombre": "Sandwichera Daewoo DSM-9781 750W",
+      "categoria": "hogar",
+      "precio": 55000,
+      "estado": "Nuevo",
+      "destacado": true,
+      "descripcion": "Sandwichera Daewoo nueva, sin uso, en su caja original cerrada.",
+      "detalle": ["750W", "Nueva, sin abrir", "En caja original"]
+    },
+    {
+      "slug": "mesa-tv",
+      "nombre": "Mesa para TV de vidrio y madera",
+      "categoria": "hogar",
+      "precio": 55000,
+      "estado": "Usado",
+      "descripcion": "Mesa para televisor combinando vidrio y madera.",
+      "detalle": ["Buen estado", "Retiro en persona"]
+    },
+    {
+      "slug": "cafetera-suono",
+      "nombre": "Cafetera Suono 600ml 650W",
+      "categoria": "hogar",
+      "precio": 32000,
+      "estado": "Nuevo",
+      "descripcion": "Cafetera Suono nueva, sin uso, en su caja original cerrada.",
+      "detalle": ["600 ml", "650W", "Nueva, sin abrir"]
+    },
+    {
+      "slug": "pileta-hormigon",
+      "nombre": "Pileta de hormigón 90x55x30",
+      "categoria": "hogar",
+      "precio": 25000,
+      "estado": "Usado",
+      "descripcion": "Pileta de hormigón para lavadero o patio.",
+      "detalle": ["Medidas: 90 cm de largo x 55 de ancho x 30 de profundidad", "Retiro en persona"]
+    },
+    {
+      "slug": "damajuana-5l",
+      "nombre": "Damajuana de 5 litros",
+      "categoria": "hogar",
+      "precio": 13000,
+      "estado": "Usado",
+      "descripcion": "Damajuana de vidrio de 5 litros, verde.",
+      "detalle": ["Capacidad: 5 litros", "Sin roturas ni cascaduras"]
+    },
+    {
+      "slug": "bandeja-picoteo",
+      "nombre": "Bandeja metálica para picoteo",
+      "categoria": "hogar",
+      "precio": 8000,
+      "estado": "Usado",
+      "descripcion": "Bandeja de metal con divisiones para servir picadas. Práctica para la mesa, el asado o la juntada.",
+      "detalle": ["5 compartimentos", "Manija en un extremo"]
+    },
+    {
+      "slug": "botellas-salsa",
+      "nombre": "Lote de botellas de salsa (+20)",
+      "categoria": "hogar",
+      "precio": 8000,
+      "estado": "Usado",
+      "descripcion": "Lote de más de 20 botellas de vidrio para salsa.",
+      "detalle": ["Más de 20 unidades", "Limpias", "Se venden todas juntas"]
+    },
+
+    {
+      "slug": "bicicleta-firebird",
+      "nombre": "Mountain bike Fire Bird HE-2021 rodado 29",
+      "categoria": "varios",
+      "precio": 195000,
+      "estado": "Usado",
+      "destacado": true,
+      "descripcion": "Mountain bike Fire Bird HE-2021, cuadro de aluminio, rodado 29, con frenos a disco adelante y atrás.",
+      "detalle": [
+        "Cuadro de aluminio",
+        "Rodado 29",
+        "Frenos a disco en las dos ruedas",
+        "Suspensión delantera",
+        "Cambios y manijas Shimano, 21 velocidades",
+        "CONSULTAR talle del cuadro antes de comprar"
+      ]
+    },
+    {
+      "slug": "camisa-jean",
+      "nombre": "Camisa de jean talle M",
+      "categoria": "varios",
+      "precio": 9000,
+      "estado": "Usado",
+      "descripcion": "Camisa de jean, talle M.",
+      "detalle": ["Talle M", "Buen estado"]
+    },
+    {
+      "slug": "camisa-mch",
+      "nombre": "Camisa MCH azul talle 40",
+      "categoria": "varios",
+      "precio": 8000,
+      "estado": "Usado",
+      "descripcion": "Camisa MCH azul, talle 40.",
+      "detalle": ["Talle 40", "Buen estado"]
+    },
+    {
+      "slug": "libro-lengua-literatura",
+      "nombre": "Lengua y Literatura para pensar — Kapelusz",
+      "categoria": "varios",
+      "precio": 10000,
+      "estado": "Usado",
+      "descripcion": "Libro de texto escolar de la colección Prácticas del Lenguaje, editorial Kapelusz Norma.",
+      "detalle": [
+        "Lectura y producción de textos literarios",
+        "Contenidos gramaticales y normativa",
+        "Fichero de ortografía y antología literaria",
+        "Tapas con desgaste en cantos, hojas completas"
+      ]
+    },
+    {
+      "slug": "carpeta-escocesa",
+      "nombre": "Carpeta escolar 3 anillos escocesa",
+      "categoria": "varios",
+      "precio": 7000,
+      "estado": "Usado",
+      "descripcion": "Carpeta escolar de 3 anillos con cierre, tela escocesa azul.",
+      "detalle": [
+        "3 anillos metálicos",
+        "Cierre perimetral completo",
+        "Bolsillo exterior y bolsillos internos",
+        "Manija para llevarla"
+      ]
+    }
+  ]
+}
