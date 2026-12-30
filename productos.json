@@ -3,7 +3,7 @@
   "nombre": "Nico Vende",
   "subtitulo": "Coleccionables, retro y usados en buen estado",
   "ciudad": "Villa Regina, Río Negro",
-  "whatsapp": "5492984230923",
+  "whatsapp": "5492941XXXXXX",
   "mensajeBase": "Hola! Te consulto por"
  },
  "categorias": [
@@ -543,6 +543,804 @@
    "fotos": [
     "carpeta-escocesa-1.jpg",
     "carpeta-escocesa-2.jpg"
+   ]
+  },
+  {
+   "slug": "cartel-jaws",
+   "nombre": "Cartel de chapa Jaws Amity Island",
+   "categoria": "coleccion",
+   "precio": 40000,
+   "estado": "Usado",
+   "descripcion": "Cartel de chapa de Tiburon (Jaws), replica del cartel de Amity Island. Pieza exclusiva de Loot Crate.",
+   "detalle": [
+    "Chapa impresa",
+    "Exclusivo de Loot Crate",
+    "Ideal para decorar"
+   ],
+   "fotos": [
+    "cartel-jaws-1.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "bookmark-llorona",
+   "nombre": "Senalador de metal La Llorona Loot Crate",
+   "categoria": "coleccion",
+   "precio": 24000,
+   "estado": "Nuevo",
+   "descripcion": "Senalador de libros de metal con la figura de La Llorona, de la coleccion Fright Legends & Lore de Loot Crate. Viene en su caja con la ficha del personaje.",
+   "detalle": [
+    "Metal, 5 cm",
+    "Con borla",
+    "En su caja original",
+    "Exclusivo Loot Crate"
+   ],
+   "fotos": [
+    "bookmark-llorona-1.jpg",
+    "bookmark-llorona-2.jpg",
+    "bookmark-llorona-3.jpg"
+   ]
+  },
+  {
+   "slug": "bookmark-baba-yaga",
+   "nombre": "Senalador de metal Baba Yaga Loot Crate",
+   "categoria": "coleccion",
+   "precio": 24000,
+   "estado": "Nuevo",
+   "descripcion": "Senalador de libros de metal con la figura de Baba Yaga, de la coleccion Fright Legends & Lore de Loot Crate. Viene en su caja.",
+   "detalle": [
+    "Metal",
+    "Con borla",
+    "En su caja original",
+    "Exclusivo Loot Crate"
+   ],
+   "fotos": [
+    "bookmark-baba-yaga-1.jpg",
+    "bookmark-baba-yaga-2.jpg"
+   ]
+  },
+  {
+   "slug": "annabelle-3d",
+   "nombre": "Annabelle Comes Home set 3D Loot Crate",
+   "categoria": "coleccion",
+   "precio": 14000,
+   "estado": "Nuevo",
+   "descripcion": "Set promocional de Annabelle Comes Home (El Conjuro) de Loot Crate: lentes 3D anaglifo, la lamina que se ve en 3D y la bolsa promocional.",
+   "detalle": [
+    "Lentes 3D incluidos",
+    "Bolsa promocional de epoca",
+    "Exclusivo Loot Crate"
+   ],
+   "fotos": [
+    "annabelle-3d-1.jpg",
+    "annabelle-3d-2.jpg",
+    "annabelle-3d-3.jpg",
+    "annabelle-3d-4.jpg",
+    "annabelle-3d-5.jpg"
+   ]
+  },
+  {
+   "slug": "funko-carrie",
+   "nombre": "Funko Pop Carrie 467",
+   "categoria": "coleccion",
+   "precio": 45000,
+   "estado": "Nuevo",
+   "descripcion": "Funko Pop de Carrie numero 467, la version con sangre. En su caja original.",
+   "detalle": [
+    "Numero 467",
+    "Caja original",
+    "Sin abrir"
+   ],
+   "fotos": [
+    "funko-carrie-1.jpg",
+    "funko-carrie-2.jpg",
+    "funko-carrie-3.jpg",
+    "funko-carrie-4.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "funko-norman-bates",
+   "nombre": "Funko Pop Norman Bates 466 Psycho",
+   "categoria": "coleccion",
+   "precio": 40000,
+   "estado": "Nuevo",
+   "descripcion": "Funko Pop de Norman Bates (Psicosis) numero 466. En su caja original.",
+   "detalle": [
+    "Numero 466",
+    "Linea Movies",
+    "Caja original"
+   ],
+   "fotos": [
+    "funko-norman-bates-1.jpg",
+    "funko-norman-bates-2.jpg",
+    "funko-norman-bates-3.jpg",
+    "funko-norman-bates-4.jpg",
+    "funko-norman-bates-5.jpg"
+   ]
+  },
+  {
+   "slug": "funko-tommy",
+   "nombre": "Funko Pop Tommy Pickles 225 Rugrats",
+   "categoria": "coleccion",
+   "precio": 51000,
+   "estado": "Usado",
+   "descripcion": "Funko Pop de Tommy Pickles de Rugrats, numero 225. El muneco esta impecable; LA CAJA TIENE DANO, se ve en las fotos.",
+   "detalle": [
+    "Numero 225",
+    "Linea Animation",
+    "Caja con desgaste - mirar fotos",
+    "Muneco en buen estado"
+   ],
+   "fotos": [
+    "funko-tommy-1.jpg",
+    "funko-tommy-2.jpg",
+    "funko-tommy-3.jpg",
+    "funko-tommy-4.jpg"
+   ]
+  },
+  {
+   "slug": "funko-weaponized-rick",
+   "nombre": "Funko Pop Weaponized Rick 172",
+   "categoria": "coleccion",
+   "precio": 47000,
+   "estado": "Nuevo",
+   "descripcion": "Funko Pop Weaponized Rick de Rick and Morty, numero 172. En su caja original.",
+   "detalle": [
+    "Numero 172",
+    "Linea Animation",
+    "Caja original"
+   ],
+   "fotos": [
+    "funko-weaponized-rick-1.jpg",
+    "funko-weaponized-rick-2.jpg",
+    "funko-weaponized-rick-3.jpg",
+    "funko-weaponized-rick-4.jpg"
+   ]
+  },
+  {
+   "slug": "funko-breezly",
+   "nombre": "Funko Pop Breezly 277 Hanna Barbera",
+   "categoria": "coleccion",
+   "precio": 50000,
+   "estado": "Nuevo",
+   "descripcion": "Funko Pop de Breezly, de Hanna Barbera, numero 277. En su caja original.",
+   "detalle": [
+    "Numero 277",
+    "Linea Animation",
+    "Caja original"
+   ],
+   "fotos": [
+    "funko-breezly-1.jpg",
+    "funko-breezly-2.jpg",
+    "funko-breezly-3.jpg",
+    "funko-breezly-4.jpg"
+   ]
+  },
+  {
+   "slug": "funko-swackhammer",
+   "nombre": "Funko Pop Swackhammer 416 Space Jam",
+   "categoria": "coleccion",
+   "precio": 67000,
+   "estado": "Nuevo",
+   "descripcion": "Funko Pop de Swackhammer, el villano de Space Jam, numero 416. En su caja original.",
+   "detalle": [
+    "Numero 416",
+    "Linea Movies",
+    "Caja original"
+   ],
+   "fotos": [
+    "funko-swackhammer-1.jpg",
+    "funko-swackhammer-2.jpg",
+    "funko-swackhammer-3.jpg",
+    "funko-swackhammer-4.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "sw-ody-mandrell",
+   "nombre": "Star Wars Episodio 1 Ody Mandrell con Otoga 222",
+   "categoria": "coleccion",
+   "precio": 87000,
+   "estado": "Nuevo",
+   "descripcion": "Figura de Ody Mandrell con su droide Otoga 222, Star Wars Episodio 1, linea CommTech de Hasbro. Blister sin abrir.",
+   "detalle": [
+    "Hasbro, 1999",
+    "Linea CommTech",
+    "Blister cerrado",
+    "Incluye chip CommTech"
+   ],
+   "fotos": [
+    "sw-ody-mandrell-1.jpg",
+    "sw-ody-mandrell-2.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "sw-mos-espa",
+   "nombre": "Star Wars Mos Espa Encounter set Hasbro",
+   "categoria": "coleccion",
+   "precio": 117000,
+   "estado": "Nuevo",
+   "descripcion": "Set Mos Espa Encounter de Star Wars Episodio 1: Sebulba, Jar Jar Binks y Anakin Skywalker. Caja cerrada.",
+   "detalle": [
+    "Hasbro, Episodio 1",
+    "3 figuras",
+    "Caja original cerrada",
+    "Linea CommTech"
+   ],
+   "fotos": [
+    "sw-mos-espa-1.jpg",
+    "sw-mos-espa-2.jpg",
+    "sw-mos-espa-3.jpg",
+    "sw-mos-espa-4.jpg",
+    "sw-mos-espa-5.jpg",
+    "sw-mos-espa-6.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "figura-sonic",
+   "nombre": "Figura Sonic and Rings Loot Crate SEGA",
+   "categoria": "coleccion",
+   "precio": 40000,
+   "estado": "Nuevo",
+   "descripcion": "Figura de Sonic corriendo sobre la base de Green Hill con los anillos dorados. Pieza de Loot Crate con licencia SEGA.",
+   "detalle": [
+    "15 cm",
+    "Licencia SEGA",
+    "Base Green Hill",
+    "En su caja"
+   ],
+   "fotos": [
+    "figura-sonic-1.jpg",
+    "figura-sonic-2.jpg",
+    "figura-sonic-3.jpg",
+    "figura-sonic-4.jpg"
+   ]
+  },
+  {
+   "slug": "spawn-samurai",
+   "nombre": "Figura McFarlane Spawn Samurai Wars con espada",
+   "categoria": "coleccion",
+   "precio": 90000,
+   "estado": "Usado",
+   "descripcion": "Figura de Spawn Samurai Wars de McFarlane Toys, completa y con su espada.",
+   "detalle": [
+    "McFarlane Toys",
+    "Completa con espada",
+    "Muy buen estado"
+   ],
+   "fotos": [
+    "spawn-samurai-1.jpg",
+    "spawn-samurai-2.jpg",
+    "spawn-samurai-3.jpg",
+    "spawn-samurai-4.jpg",
+    "spawn-samurai-5.jpg"
+   ]
+  },
+  {
+   "slug": "simpsons-krusty",
+   "nombre": "Figura Krusty el payaso Simpsons Playmates",
+   "categoria": "coleccion",
+   "precio": 54000,
+   "estado": "Usado",
+   "descripcion": "Figura de Krusty el payaso de la linea World of Springfield de Playmates. Incluye accesorios.",
+   "detalle": [
+    "Playmates",
+    "World of Springfield",
+    "Con accesorios"
+   ],
+   "fotos": [
+    "simpsons-krusty-1.jpg",
+    "simpsons-krusty-2.jpg",
+    "simpsons-krusty-3.jpg",
+    "simpsons-krusty-4.jpg"
+   ]
+  },
+  {
+   "slug": "simpsons-smithers",
+   "nombre": "Figura Smithers Simpsons Playmates",
+   "categoria": "coleccion",
+   "precio": 49000,
+   "estado": "Usado",
+   "descripcion": "Figura de Waylon Smithers de la linea World of Springfield de Playmates. Incluye accesorios.",
+   "detalle": [
+    "Playmates",
+    "World of Springfield",
+    "Con accesorios"
+   ],
+   "fotos": [
+    "simpsons-smithers-1.jpg",
+    "simpsons-smithers-2.jpg",
+    "simpsons-smithers-3.jpg",
+    "simpsons-smithers-4.jpg"
+   ]
+  },
+  {
+   "slug": "marvel-3d-strange",
+   "nombre": "Figura Marvel Heroes 3D Doctor Strange 18 Salvat",
+   "categoria": "coleccion",
+   "precio": 45000,
+   "estado": "Usado",
+   "descripcion": "Figura de Doctor Strange numero 18 de la coleccion Marvel Heroes 3D de Salvat. Incluye el fasciculo y el poster.",
+   "detalle": [
+    "Coleccion Salvat",
+    "Numero 18",
+    "Con fasciculo",
+    "Con poster"
+   ],
+   "fotos": [
+    "marvel-3d-strange-1.jpg",
+    "marvel-3d-strange-2.jpg",
+    "marvel-3d-strange-3.jpg"
+   ]
+  },
+  {
+   "slug": "marvel-3d-mystique",
+   "nombre": "Figura Marvel Heroes 3D Mystique 14 Salvat",
+   "categoria": "coleccion",
+   "precio": 63000,
+   "estado": "Usado",
+   "descripcion": "Figura de Mystique numero 14 de la coleccion Marvel Heroes 3D de Salvat. Incluye el fasciculo y el poster.",
+   "detalle": [
+    "Coleccion Salvat",
+    "Numero 14",
+    "Con fasciculo",
+    "Con poster"
+   ],
+   "fotos": [
+    "marvel-3d-mystique-1.jpg",
+    "marvel-3d-mystique-2.jpg",
+    "marvel-3d-mystique-3.jpg"
+   ]
+  },
+  {
+   "slug": "marvel-3d-tormenta",
+   "nombre": "Figura Marvel Heroes 3D Tormenta 17 Salvat",
+   "categoria": "coleccion",
+   "precio": 54000,
+   "estado": "Usado",
+   "descripcion": "Figura de Tormenta (Storm) numero 17 de la coleccion Marvel Heroes 3D de Salvat. Incluye el fasciculo y el poster.",
+   "detalle": [
+    "Coleccion Salvat",
+    "Numero 17",
+    "Con fasciculo",
+    "Con poster"
+   ],
+   "fotos": [
+    "marvel-3d-tormenta-1.jpg",
+    "marvel-3d-tormenta-2.jpg"
+   ]
+  },
+  {
+   "slug": "guerreros-medioevo",
+   "nombre": "Guerreros del Medioevo La Conquista mazo Winhit",
+   "categoria": "coleccion",
+   "precio": 22000,
+   "estado": "Usado",
+   "descripcion": "Juego de cartas Guerreros del Medioevo - La Conquista, de Winhit, industria argentina. Incluye el mazo, el mapa y las instrucciones.",
+   "detalle": [
+    "43 cartas",
+    "Con mapa e instrucciones",
+    "Industria argentina",
+    "Winhit"
+   ],
+   "fotos": [
+    "guerreros-medioevo-1.jpg",
+    "guerreros-medioevo-2.jpg",
+    "guerreros-medioevo-3.jpg",
+    "guerreros-medioevo-4.jpg"
+   ]
+  },
+  {
+   "slug": "cartas-dbz-caja",
+   "nombre": "Cartas Dragon Ball Z coleccionables con tablero",
+   "categoria": "coleccion",
+   "precio": 15000,
+   "estado": "Usado",
+   "descripcion": "Juego de cartas coleccionables de Dragon Ball Z con su caja y el tablero controlador de cartitas.",
+   "detalle": [
+    "Con caja original",
+    "Incluye tablero controlador"
+   ],
+   "fotos": [
+    "cartas-dbz-caja-1.jpg",
+    "cartas-dbz-caja-2.jpg",
+    "cartas-dbz-caja-3.jpg"
+   ]
+  },
+  {
+   "slug": "dardos-magneticos",
+   "nombre": "Tablero de dardos magnetico enrollable con 4 dardos",
+   "categoria": "varios",
+   "precio": 18000,
+   "estado": "Nuevo",
+   "descripcion": "Tablero de dardos magnetico, enrollable y reversible, con 4 dardos. Viene en su tubo.",
+   "detalle": [
+    "Reversible, 2 juegos",
+    "4 dardos magneticos",
+    "Enrollable",
+    "En su tubo"
+   ],
+   "fotos": [
+    "dardos-magneticos-1.jpg",
+    "dardos-magneticos-2.jpg",
+    "dardos-magneticos-3.jpg"
+   ]
+  },
+  {
+   "slug": "telefono-disco",
+   "nombre": "Telefono antiguo a disco Siemens Entel",
+   "categoria": "retro",
+   "precio": 41000,
+   "estado": "Usado",
+   "descripcion": "Telefono antiguo a disco Siemens de la epoca de ENTEL, color gris. Pieza de decoracion vintage.",
+   "detalle": [
+    "Siemens / ENTEL",
+    "A disco",
+    "Decoracion vintage"
+   ],
+   "fotos": [
+    "telefono-disco-1.jpg",
+    "telefono-disco-2.jpg",
+    "telefono-disco-3.jpg",
+    "telefono-disco-4.jpg",
+    "telefono-disco-5.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "lata-bay-biscuits",
+   "nombre": "Lata antigua de galletitas Bay Biscuits",
+   "categoria": "retro",
+   "precio": 15000,
+   "estado": "Usado",
+   "descripcion": "Lata antigua de galletitas Bay Biscuits. Tiene el desgaste propio de la epoca, se ve en las fotos.",
+   "detalle": [
+    "Lata litografiada",
+    "Con desgaste de epoca",
+    "Decoracion vintage"
+   ],
+   "fotos": [
+    "lata-bay-biscuits-1.jpg",
+    "lata-bay-biscuits-2.jpg"
+   ]
+  },
+  {
+   "slug": "lata-pavesini",
+   "nombre": "Lata antigua de galletitas Pavesini",
+   "categoria": "retro",
+   "precio": 18000,
+   "estado": "Usado",
+   "descripcion": "Lata antigua de galletitas Pavesini Argentina, con tapa roja. Tiene oxido y desgaste, se ve en las fotos.",
+   "detalle": [
+    "Pavesini Argentina",
+    "Con oxido y desgaste",
+    "Decoracion vintage"
+   ],
+   "fotos": [
+    "lata-pavesini-1.jpg",
+    "lata-pavesini-2.jpg",
+    "lata-pavesini-3.jpg"
+   ]
+  },
+  {
+   "slug": "lata-nesquik",
+   "nombre": "Lata Nesquik con posavasos",
+   "categoria": "retro",
+   "precio": 12000,
+   "estado": "Usado",
+   "descripcion": "Lata de Nesquik con un posavasos decorado. Pieza de coleccion.",
+   "detalle": [
+    "Lata litografiada",
+    "Incluye posavasos"
+   ],
+   "fotos": [
+    "lata-nesquik-1.jpg",
+    "lata-nesquik-2.jpg"
+   ]
+  },
+  {
+   "slug": "campanillas-antiguas",
+   "nombre": "Par de campanillas electricas antiguas",
+   "categoria": "retro",
+   "precio": 15000,
+   "estado": "Usado",
+   "descripcion": "Dos campanillas electricas antiguas, de las que se usaban en timbres y centrales. SE VENDEN SIN PROBAR, como pieza de coleccion.",
+   "detalle": [
+    "Dos unidades",
+    "SIN PROBAR",
+    "Pieza de coleccion"
+   ],
+   "fotos": [
+    "campanillas-antiguas-1.jpg",
+    "campanillas-antiguas-2.jpg"
+   ]
+  },
+  {
+   "slug": "catalogo-toyota-celica",
+   "nombre": "Catalogo Maestro de repuestos Toyota Celica 1977",
+   "categoria": "manuales",
+   "precio": 171000,
+   "estado": "Usado",
+   "descripcion": "Catalogo Maestro de repuestos Toyota, cubre Celica 1977 y Corolla 1980. Original de epoca, distribuido por Grandio y Lopez. Muy completo, con despieces.",
+   "detalle": [
+    "Original de epoca",
+    "Celica 1977 y Corolla 1980",
+    "Despieces completos",
+    "Tapas duras"
+   ],
+   "fotos": [
+    "catalogo-toyota-celica-1.jpg",
+    "catalogo-toyota-celica-2.jpg",
+    "catalogo-toyota-celica-3.jpg",
+    "catalogo-toyota-celica-4.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "folletos-toyota",
+   "nombre": "Lote de folletos antiguos Toyota Corona y Corolla",
+   "categoria": "manuales",
+   "precio": 27000,
+   "estado": "Usado",
+   "descripcion": "Lote de folletos originales de epoca de Toyota Corona y Toyota Corolla, con fotos y especificaciones.",
+   "detalle": [
+    "Originales de epoca",
+    "Corona y Corolla",
+    "Con especificaciones"
+   ],
+   "fotos": [
+    "folletos-toyota-1.jpg",
+    "folletos-toyota-2.jpg",
+    "folletos-toyota-3.jpg",
+    "folletos-toyota-4.jpg"
+   ]
+  },
+  {
+   "slug": "memorias-ram",
+   "nombre": "Memorias RAM retro DDR y SDRAM",
+   "categoria": "varios",
+   "precio": 15000,
+   "estado": "Usado",
+   "descripcion": "Varias memorias RAM retro para equipos viejos: SDRAM PC100 y PC133 de 64/128 MB, y DDR400 PC3200 de 256 MB y 1 GB. Precio por unidad segun modelo, entre 8.000 y 19.000. CONSULTAR cual necesitas.",
+   "detalle": [
+    "SDRAM PC100 y PC133",
+    "DDR 400 PC3200",
+    "Varias capacidades",
+    "Consultar modelo y precio"
+   ],
+   "fotos": [
+    "memorias-ram-1.jpg",
+    "memorias-ram-2.jpg",
+    "memorias-ram-3.jpg",
+    "memorias-ram-4.jpg",
+    "memorias-ram-5.jpg",
+    "memorias-ram-6.jpg",
+    "memorias-ram-7.jpg",
+    "memorias-ram-8.jpg"
+   ]
+  },
+  {
+   "slug": "combo-asus-athlon",
+   "nombre": "Combo ASUS K8V-X con Athlon 64 2800 y 2GB DDR400",
+   "categoria": "varios",
+   "precio": 76000,
+   "estado": "Usado",
+   "descripcion": "Combo de motherboard ASUS K8V-X socket 754 con procesador Athlon 64 2800+, 2 GB de DDR400 y slot AGP. Funcionando.",
+   "detalle": [
+    "ASUS K8V-X socket 754",
+    "Athlon 64 2800+",
+    "2 GB DDR400",
+    "Slot AGP"
+   ],
+   "fotos": [
+    "combo-asus-athlon-1.jpg",
+    "combo-asus-athlon-2.jpg",
+    "combo-asus-athlon-3.jpg",
+    "combo-asus-athlon-4.jpg",
+    "combo-asus-athlon-5.jpg"
+   ]
+  },
+  {
+   "slug": "mother-xcel2000",
+   "nombre": "Motherboard socket 370 Xcel2000 con Celeron 400",
+   "categoria": "varios",
+   "precio": 63000,
+   "estado": "Usado",
+   "descripcion": "Motherboard socket 370 PGA370 Xcel2000 con micro Celeron 400 incluido. Retro, para armar un equipo de epoca.",
+   "detalle": [
+    "Socket 370 PGA370",
+    "Incluye Celeron 400",
+    "Retro"
+   ],
+   "fotos": [
+    "mother-xcel2000-1.jpg",
+    "mother-xcel2000-2.jpg",
+    "mother-xcel2000-3.jpg"
+   ]
+  },
+  {
+   "slug": "mother-asus-p4s800d",
+   "nombre": "Motherboard ASUS P4S800D-X socket 478",
+   "categoria": "varios",
+   "precio": 44000,
+   "estado": "Usado",
+   "descripcion": "Motherboard ASUS P4S800D-X socket 478, chipset SiS, con AGP y 4 slots de memoria DDR.",
+   "detalle": [
+    "ASUS P4S800D-X",
+    "Socket 478",
+    "Chipset SiS",
+    "AGP y 4 slots DDR"
+   ],
+   "fotos": [
+    "mother-asus-p4s800d-1.jpg",
+    "mother-asus-p4s800d-2.jpg",
+    "mother-asus-p4s800d-3.jpg"
+   ]
+  },
+  {
+   "slug": "cpu-pentium3",
+   "nombre": "Procesador Intel Pentium III 750 socket 370 en caja",
+   "categoria": "varios",
+   "precio": 43000,
+   "estado": "Usado",
+   "descripcion": "Procesador Intel Pentium III 750 MHz, socket 370, codigo SL4CF. Viene en su caja original.",
+   "detalle": [
+    "Pentium III 750 MHz",
+    "Socket 370",
+    "SL4CF",
+    "Caja original"
+   ],
+   "fotos": [
+    "cpu-pentium3-1.jpg",
+    "cpu-pentium3-2.jpg",
+    "cpu-pentium3-3.jpg",
+    "cpu-pentium3-4.jpg"
+   ]
+  },
+  {
+   "slug": "placa-video-mx4000",
+   "nombre": "Placa de video GeForce MX4000 128MB AGP",
+   "categoria": "varios",
+   "precio": 26000,
+   "estado": "Usado",
+   "descripcion": "Placa de video GeForce MX4000 de 128 MB DDR, AGP 8x, con salida VGA y TV out.",
+   "detalle": [
+    "GeForce MX4000",
+    "128 MB DDR",
+    "AGP 8x",
+    "VGA y TV out"
+   ],
+   "fotos": [
+    "placa-video-mx4000-1.jpg",
+    "placa-video-mx4000-2.jpg"
+   ]
+  },
+  {
+   "slug": "placa-sonido",
+   "nombre": "Placa de sonido PCI retro",
+   "categoria": "varios",
+   "precio": 20000,
+   "estado": "Usado",
+   "descripcion": "Placa de sonido PCI para equipos retro.",
+   "detalle": [
+    "Interfaz PCI",
+    "Para equipos retro"
+   ],
+   "fotos": [
+    "placa-sonido-1.jpg",
+    "placa-sonido-2.jpg"
+   ]
+  },
+  {
+   "slug": "disyuntor-centinela",
+   "nombre": "Disyuntor diferencial Centinela 202 PD 220v",
+   "categoria": "varios",
+   "precio": 21000,
+   "estado": "Usado",
+   "descripcion": "Disyuntor diferencial Centinela 202 PD, 220v. Funcionando.",
+   "detalle": [
+    "Centinela 202 PD",
+    "220v",
+    "Funcionando"
+   ],
+   "fotos": [
+    "disyuntor-centinela-1.jpg",
+    "disyuntor-centinela-2.jpg",
+    "disyuntor-centinela-3.jpg"
+   ]
+  },
+  {
+   "slug": "hot-wheels",
+   "nombre": "Par de autitos de coleccion",
+   "categoria": "coleccion",
+   "precio": 6000,
+   "estado": "Usado",
+   "descripcion": "Dos autitos de coleccion a escala, uno tipo combi azul y blanca y otro negro.",
+   "detalle": [
+    "Dos unidades",
+    "Escala chica",
+    "Usados"
+   ],
+   "fotos": [
+    "hot-wheels-1.jpg",
+    "hot-wheels-2.jpg",
+    "hot-wheels-3.jpg"
+   ]
+  },
+  {
+   "slug": "lector-uala",
+   "nombre": "Lector de tarjetas Uala sin usar",
+   "categoria": "varios",
+   "precio": 15000,
+   "estado": "Nuevo",
+   "descripcion": "Lector de tarjetas de Uala, nuevo y en su bolsa sin abrir.",
+   "detalle": [
+    "Sin abrir",
+    "En su bolsa original"
+   ],
+   "fotos": [
+    "lector-uala-1.jpg",
+    "lector-uala-2.jpg",
+    "lector-uala-3.jpg"
+   ]
+  },
+  {
+   "slug": "sandwichera-philips",
+   "nombre": "Sandwichera Philips 700W en caja",
+   "categoria": "hogar",
+   "precio": 45000,
+   "estado": "Usado",
+   "descripcion": "Sandwichera Philips de 700W para paninis, en su caja original.",
+   "detalle": [
+    "700W",
+    "Para paninis",
+    "Con caja original"
+   ],
+   "fotos": [
+    "sandwichera-philips-1.jpg",
+    "sandwichera-philips-2.jpg"
+   ]
+  },
+  {
+   "slug": "herramienta-toyota-sst",
+   "nombre": "Herramienta especial Toyota SST 09301-00012 embrague",
+   "categoria": "manuales",
+   "precio": 405000,
+   "estado": "Nuevo",
+   "descripcion": "Herramienta especial original Toyota SST 09301-00012 para embrague. NOS, nueva de stock viejo, en su envoltorio original con la placa identificatoria.",
+   "detalle": [
+    "Toyota SST 09301-00012",
+    "NOS - nueva sin uso",
+    "Para embrague",
+    "Con envoltorio original"
+   ],
+   "fotos": [
+    "herramienta-toyota-sst-1.jpg",
+    "herramienta-toyota-sst-2.jpg",
+    "herramienta-toyota-sst-3.jpg",
+    "herramienta-toyota-sst-4.jpg",
+    "herramienta-toyota-sst-5.jpg"
+   ],
+   "destacado": true
+  },
+  {
+   "slug": "billetes-antiguos",
+   "nombre": "Lote de 7 billetes antiguos Argentina Brasil Paraguay",
+   "categoria": "coleccion",
+   "precio": 22000,
+   "estado": "Usado",
+   "descripcion": "Lote de 7 billetes antiguos de Argentina, Brasil y Paraguay para coleccion.",
+   "detalle": [
+    "7 billetes",
+    "Argentina, Brasil y Paraguay",
+    "Para coleccion"
+   ],
+   "fotos": [
+    "billetes-antiguos-1.jpg",
+    "billetes-antiguos-2.jpg"
    ]
   }
  ]
