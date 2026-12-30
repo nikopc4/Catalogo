@@ -45,7 +45,8 @@
    ],
    "fotos": [
     "manual-torino-gs-ts-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-ford-f100",
@@ -62,7 +63,8 @@
    ],
    "fotos": [
     "manual-ford-f100-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-toyota-corona",
@@ -77,7 +79,8 @@
    ],
    "fotos": [
     "manual-toyota-corona-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-fiat-128",
@@ -92,7 +95,8 @@
    ],
    "fotos": [
     "manual-fiat-128-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-opel-k180",
@@ -109,7 +113,8 @@
    ],
    "fotos": [
     "manual-opel-k180-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-fiat-125",
@@ -124,7 +129,8 @@
    ],
    "fotos": [
     "manual-fiat-125-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "catalogo-toyota-cressida",
@@ -141,7 +147,8 @@
    ],
    "fotos": [
     "catalogo-toyota-cressida-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-peugeot-504",
@@ -156,7 +163,8 @@
    ],
    "fotos": [
     "manual-peugeot-504-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "manual-toyota-tarifas",
@@ -171,7 +179,8 @@
    ],
    "fotos": [
     "manual-toyota-tarifas-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "libreta-garantia",
@@ -188,7 +197,8 @@
    ],
    "fotos": [
     "libreta-garantia-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "cartas-dragon-ball",
@@ -212,7 +222,8 @@
     "cartas-dragon-ball-4.jpg",
     "cartas-dragon-ball-5.jpg",
     "cartas-dragon-ball-6.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-squanchy",
@@ -229,7 +240,8 @@
    "fotos": [
     "funko-squanchy-1.jpg",
     "funko-squanchy-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-meeseeks",
@@ -247,7 +259,8 @@
    "fotos": [
     "funko-meeseeks-1.jpg",
     "funko-meeseeks-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "extinguidores",
@@ -267,7 +280,8 @@
     "extinguidores-2.jpg",
     "extinguidores-3.jpg",
     "extinguidores-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "stereo-8-apollon",
@@ -292,7 +306,8 @@
     "stereo-8-apollon-3.jpg",
     "stereo-8-apollon-4.jpg",
     "stereo-8-apollon-5.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "faro-antiguo",
@@ -307,7 +322,8 @@
    ],
    "fotos": [
     "faro-antiguo-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "soporte-tv-tubo",
@@ -328,7 +344,8 @@
     "soporte-tv-tubo-2.jpg",
     "soporte-tv-tubo-3.jpg",
     "soporte-tv-tubo-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "sandwichera-daewoo",
@@ -345,7 +362,8 @@
    ],
    "fotos": [
     "sandwichera-daewoo-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "mesa-tv",
@@ -365,7 +383,8 @@
     "mesa-tv-4.jpg",
     "mesa-tv-5.jpg",
     "mesa-tv-6.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "cafetera-suono",
@@ -381,7 +400,8 @@
    ],
    "fotos": [
     "cafetera-suono-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "pileta-hormigon",
@@ -399,7 +419,8 @@
     "pileta-hormigon-2.jpg",
     "pileta-hormigon-3.jpg",
     "pileta-hormigon-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "damajuana-5l",
@@ -415,7 +436,8 @@
    "fotos": [
     "damajuana-5l-1.jpg",
     "damajuana-5l-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "bandeja-picoteo",
@@ -430,7 +452,8 @@
    ],
    "fotos": [
     "bandeja-picoteo-1.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "botellas-salsa",
@@ -448,7 +471,8 @@
     "botellas-salsa-1.jpg",
     "botellas-salsa-2.jpg",
     "botellas-salsa-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "bicicleta-firebird",
@@ -473,7 +497,8 @@
     "bicicleta-firebird-4.jpg",
     "bicicleta-firebird-5.jpg",
     "bicicleta-firebird-6.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "camisa-jean",
@@ -490,7 +515,8 @@
     "camisa-jean-1.jpg",
     "camisa-jean-2.jpg",
     "camisa-jean-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "camisa-mch",
@@ -506,7 +532,8 @@
    "fotos": [
     "camisa-mch-1.jpg",
     "camisa-mch-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "libro-lengua-literatura",
@@ -525,7 +552,8 @@
     "libro-lengua-literatura-1.jpg",
     "libro-lengua-literatura-2.jpg",
     "libro-lengua-literatura-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "carpeta-escocesa",
@@ -543,7 +571,8 @@
    "fotos": [
     "carpeta-escocesa-1.jpg",
     "carpeta-escocesa-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "cartel-jaws",
@@ -560,7 +589,8 @@
    "fotos": [
     "cartel-jaws-1.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "bookmark-llorona",
@@ -579,7 +609,8 @@
     "bookmark-llorona-1.jpg",
     "bookmark-llorona-2.jpg",
     "bookmark-llorona-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "bookmark-baba-yaga",
@@ -597,7 +628,8 @@
    "fotos": [
     "bookmark-baba-yaga-1.jpg",
     "bookmark-baba-yaga-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "annabelle-3d",
@@ -617,7 +649,8 @@
     "annabelle-3d-3.jpg",
     "annabelle-3d-4.jpg",
     "annabelle-3d-5.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-carrie",
@@ -637,7 +670,8 @@
     "funko-carrie-3.jpg",
     "funko-carrie-4.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "funko-norman-bates",
@@ -657,7 +691,8 @@
     "funko-norman-bates-3.jpg",
     "funko-norman-bates-4.jpg",
     "funko-norman-bates-5.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-tommy",
@@ -677,7 +712,8 @@
     "funko-tommy-2.jpg",
     "funko-tommy-3.jpg",
     "funko-tommy-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-weaponized-rick",
@@ -696,7 +732,8 @@
     "funko-weaponized-rick-2.jpg",
     "funko-weaponized-rick-3.jpg",
     "funko-weaponized-rick-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-breezly",
@@ -715,7 +752,8 @@
     "funko-breezly-2.jpg",
     "funko-breezly-3.jpg",
     "funko-breezly-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "funko-swackhammer",
@@ -735,7 +773,8 @@
     "funko-swackhammer-3.jpg",
     "funko-swackhammer-4.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "sw-ody-mandrell",
@@ -754,7 +793,8 @@
     "sw-ody-mandrell-1.jpg",
     "sw-ody-mandrell-2.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "sw-mos-espa",
@@ -777,7 +817,8 @@
     "sw-mos-espa-5.jpg",
     "sw-mos-espa-6.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "figura-sonic",
@@ -797,7 +838,8 @@
     "figura-sonic-2.jpg",
     "figura-sonic-3.jpg",
     "figura-sonic-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "spawn-samurai",
@@ -817,7 +859,8 @@
     "spawn-samurai-3.jpg",
     "spawn-samurai-4.jpg",
     "spawn-samurai-5.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "simpsons-krusty",
@@ -836,7 +879,8 @@
     "simpsons-krusty-2.jpg",
     "simpsons-krusty-3.jpg",
     "simpsons-krusty-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "simpsons-smithers",
@@ -855,7 +899,8 @@
     "simpsons-smithers-2.jpg",
     "simpsons-smithers-3.jpg",
     "simpsons-smithers-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "marvel-3d-strange",
@@ -874,7 +919,8 @@
     "marvel-3d-strange-1.jpg",
     "marvel-3d-strange-2.jpg",
     "marvel-3d-strange-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "marvel-3d-mystique",
@@ -893,7 +939,8 @@
     "marvel-3d-mystique-1.jpg",
     "marvel-3d-mystique-2.jpg",
     "marvel-3d-mystique-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "marvel-3d-tormenta",
@@ -911,7 +958,8 @@
    "fotos": [
     "marvel-3d-tormenta-1.jpg",
     "marvel-3d-tormenta-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "guerreros-medioevo",
@@ -931,7 +979,8 @@
     "guerreros-medioevo-2.jpg",
     "guerreros-medioevo-3.jpg",
     "guerreros-medioevo-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "cartas-dbz-caja",
@@ -948,7 +997,8 @@
     "cartas-dbz-caja-1.jpg",
     "cartas-dbz-caja-2.jpg",
     "cartas-dbz-caja-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "dardos-magneticos",
@@ -967,7 +1017,8 @@
     "dardos-magneticos-1.jpg",
     "dardos-magneticos-2.jpg",
     "dardos-magneticos-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "telefono-disco",
@@ -988,7 +1039,8 @@
     "telefono-disco-4.jpg",
     "telefono-disco-5.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "lata-bay-biscuits",
@@ -1005,7 +1057,8 @@
    "fotos": [
     "lata-bay-biscuits-1.jpg",
     "lata-bay-biscuits-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "lata-pavesini",
@@ -1023,7 +1076,8 @@
     "lata-pavesini-1.jpg",
     "lata-pavesini-2.jpg",
     "lata-pavesini-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "lata-nesquik",
@@ -1039,7 +1093,8 @@
    "fotos": [
     "lata-nesquik-1.jpg",
     "lata-nesquik-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "campanillas-antiguas",
@@ -1056,7 +1111,8 @@
    "fotos": [
     "campanillas-antiguas-1.jpg",
     "campanillas-antiguas-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "catalogo-toyota-celica",
@@ -1077,7 +1133,8 @@
     "catalogo-toyota-celica-3.jpg",
     "catalogo-toyota-celica-4.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "folletos-toyota",
@@ -1096,7 +1153,8 @@
     "folletos-toyota-2.jpg",
     "folletos-toyota-3.jpg",
     "folletos-toyota-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "memorias-ram",
@@ -1120,7 +1178,8 @@
     "memorias-ram-6.jpg",
     "memorias-ram-7.jpg",
     "memorias-ram-8.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "combo-asus-athlon",
@@ -1141,7 +1200,8 @@
     "combo-asus-athlon-3.jpg",
     "combo-asus-athlon-4.jpg",
     "combo-asus-athlon-5.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "mother-xcel2000",
@@ -1159,7 +1219,8 @@
     "mother-xcel2000-1.jpg",
     "mother-xcel2000-2.jpg",
     "mother-xcel2000-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "mother-asus-p4s800d",
@@ -1178,7 +1239,8 @@
     "mother-asus-p4s800d-1.jpg",
     "mother-asus-p4s800d-2.jpg",
     "mother-asus-p4s800d-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "cpu-pentium3",
@@ -1198,7 +1260,8 @@
     "cpu-pentium3-2.jpg",
     "cpu-pentium3-3.jpg",
     "cpu-pentium3-4.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "placa-video-mx4000",
@@ -1216,7 +1279,8 @@
    "fotos": [
     "placa-video-mx4000-1.jpg",
     "placa-video-mx4000-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "placa-sonido",
@@ -1232,7 +1296,8 @@
    "fotos": [
     "placa-sonido-1.jpg",
     "placa-sonido-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "disyuntor-centinela",
@@ -1250,7 +1315,8 @@
     "disyuntor-centinela-1.jpg",
     "disyuntor-centinela-2.jpg",
     "disyuntor-centinela-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "hot-wheels",
@@ -1268,7 +1334,8 @@
     "hot-wheels-1.jpg",
     "hot-wheels-2.jpg",
     "hot-wheels-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "lector-uala",
@@ -1285,7 +1352,8 @@
     "lector-uala-1.jpg",
     "lector-uala-2.jpg",
     "lector-uala-3.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "sandwichera-philips",
@@ -1302,7 +1370,8 @@
    "fotos": [
     "sandwichera-philips-1.jpg",
     "sandwichera-philips-2.jpg"
-   ]
+   ],
+   "vendido": false
   },
   {
    "slug": "herramienta-toyota-sst",
@@ -1324,7 +1393,8 @@
     "herramienta-toyota-sst-4.jpg",
     "herramienta-toyota-sst-5.jpg"
    ],
-   "destacado": true
+   "destacado": true,
+   "vendido": false
   },
   {
    "slug": "billetes-antiguos",
@@ -1341,7 +1411,8 @@
    "fotos": [
     "billetes-antiguos-1.jpg",
     "billetes-antiguos-2.jpg"
-   ]
+   ],
+   "vendido": false
   }
  ]
 }
