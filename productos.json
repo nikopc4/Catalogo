@@ -478,7 +478,7 @@
    "slug": "bicicleta-firebird",
    "nombre": "Mountain bike Fire Bird HE-2021 rodado 29",
    "categoria": "varios",
-   "precio": 195000,
+   "precio": 235000,
    "estado": "Usado",
    "destacado": true,
    "descripcion": "Mountain bike Fire Bird HE-2021, cuadro de aluminio, rodado 29, con frenos a disco adelante y atrás.",
@@ -860,7 +860,7 @@
     "spawn-samurai-4.jpg",
     "spawn-samurai-5.jpg"
    ],
-   "vendido": false
+   "vendido": true
   },
   {
    "slug": "simpsons-krusty",
